@@ -1,0 +1,3 @@
+url=jdbc:mysql://localhost:3306/farmacia_db?useUnicode=true&characterEncoding=UTF-8&useSSL=false&allowPublicKeyRetrieval=true
+user=farmacia_app
+password=Farmacia2026
